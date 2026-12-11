@@ -1,3 +1,14 @@
 [build]
   publish = "."
   command = ""
+
+# Unlisted page: keep it out of search engines and archives.
+[[headers]]
+  for = "/creative-whispers/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/creative-whispers"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
